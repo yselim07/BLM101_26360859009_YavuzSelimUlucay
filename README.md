@@ -15,7 +15,7 @@ Bu projede kullanıcıdan alınan ASCII tablosundaki karakterler ile yazılmış
 - Gereksinim: Python 3.8 veya üzeri (herhangi bir ek kütüphaneye ihtiyaç yoktur)
   
 - Çalıştırma: Reponun bulunduğu dizinin terminalini açıp aşağıdaki komutu çalıştırın:
-`python src/main.py`
+`python src/ASCII-ve-SEZAR-ŞİFRELEME.py`
 
 ## Proje ve Algoritma Açıklaması
 - Algoritma 3 seçenekten oluşuyor: ASCII tablosu yazdırma, Sezar şifreleme ve Sezar çözme
@@ -28,7 +28,7 @@ Bu projede kullanıcıdan alınan ASCII tablosundaki karakterler ile yazılmış
 - `menü` : Kullanıcıya 0-3 arası konsol menüsü sunar, hatalı girilen seçenekleri ve kaydırma anahtarlarını yakalar tekrar giriş ister, kaydırma anahtarının `% 26` işlemi yapılarak anahtar 0-25 arasına indirgenir.
 
 ## Repo Dosyası  
-- `src/main.py` - Python kaynak kodu
+- `src/ASCII-ve-SEZAR-ŞİFRELEME.py` - Python kaynak kodu
 
 - `sunum.pdf` - Proje sunumu
 
