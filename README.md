@@ -1,4 +1,4 @@
-# BLM101_26360859009_
+# BLM101_26360859009_YavuzSelimUlucay
 
 ## Öğrenci Bilgileri:
 - Ad Soyad: Yavuz Selim Uluçay
