@@ -25,7 +25,7 @@ Bu projede kullanıcıdan alınan ASCII tablosundaki karakterler ile yazılmış
 
 - `sezar_cozme(metin, kaydirma_anahtar)` : Kullanıcıdan alınan şifreli metni kullanıcıdan alınan anahtar kadar geri sararak çözer. Alfabenin dışına taşma kontrolü yapar eğer varsa alfabenin sonuna döndürür.
 
-- `menü` : Kullanıcıya 0-3 arası konsol menüsü sunar, hatalı girilen seçenekleri ve kaydırma anahtarlarını yakalar tekrar giriş ister, kaydırma anahtarının `% 26` işlemi yapılarak anahtar 0-25 arasına indirgenir.
+- `menu()` : Kullanıcıya 0-3 arası konsol menüsü sunar, hatalı girilen seçenekleri ve kaydırma anahtarlarını yakalar tekrar giriş ister, kaydırma anahtarının `% 26` işlemi yapılarak anahtar 0-25 arasına indirgenir.
 
 ## Repo Dosyası  
 - `src/ASCII-ve-SEZAR-ŞİFRELEME.py` - Python kaynak kodu
