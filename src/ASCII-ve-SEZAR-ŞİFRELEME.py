@@ -63,13 +63,13 @@ def ascii_tablosu_yazdir(metin): #FONKSİYONA VERİLEN METNİN HER KARAKTERİN �
         onluk = ord(karakter)
         if onluk > 127:
             print("ASCII dışı karakter tespit edildi. İşlem sonlandırılıyor...")
-            return
+            return#FONKSİYONU SONLANDIRIR.
     print("-------------------------------------")#ASCII TABLOYU YAZDIRMA BAŞLANGICI
     print("| KARAKTER | ONLUK | İKİLİK(BİNARY) |")
     print("-------------------------------------")
     for karakter in metin:
         onluk = ord(karakter)
-        print(f"|{karakter:10}|{onluk:^7}|{format(onluk,'08b'):^16}|")
+        print(f"|{karakter:<10}|{onluk:^7}|{format(onluk,'08b'):^16}|")
 
     
 def menu():#BU FONKSİYON BİZE MENÜLERİ GÖSTERİP GEREKLİ FONKSİYONLARI ÇAĞIRIR 
