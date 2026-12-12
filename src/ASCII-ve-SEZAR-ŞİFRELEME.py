@@ -1,6 +1,6 @@
 def sezar_sifreleme(metin,kaydirma_anahtar): #GİRİLEN METNİ VE GİRİLEN KARAKTER KAYDIRMA DEĞERİ İLE  ŞİFRELEME
-    sifreli_metin=[]
-    sifre=""
+    sifreli_metin = []
+    sifre = ""
     for karakter in metin:
         harf=ord(karakter)
         if (harf>64 and harf<91 ):#BÜYÜK HARFLERİN ŞİFRELEME
@@ -22,14 +22,14 @@ def sezar_sifreleme(metin,kaydirma_anahtar): #GİRİLEN METNİ VE GİRİLEN KARA
                 atanacak = chr(sifreli_harf)
                 sifreli_metin.append(atanacak)
         else:  #SEMBOL VE SAYILARIN DEĞİŞTİRİLMEDEN LİSTEYE KAYIT EDİLMESİ
-            atanacak=chr(harf)
+            atanacak = chr(harf)
             sifreli_metin.append(atanacak)
     for i in range(len(sifreli_metin)):
-        sifre+=sifreli_metin[i]
+        sifre += sifreli_metin[i]
     print("Sifreli Metin : " + sifre)
 
 def sezar_cozme(metin,kaydirma_anahtar): #GİRİLEN METNİ VE GİRİLEN KARAKTER KAYDIRMA DEĞERİ İLE ÇÖZME
-    sifreli_metin=[]
+    sifreli_metin = []
     sifre = ""
     for karakter in metin:
         harf=ord(karakter)
@@ -52,22 +52,23 @@ def sezar_cozme(metin,kaydirma_anahtar): #GİRİLEN METNİ VE GİRİLEN KARAKTER
                 atanacak = chr(sifreli_harf)
                 sifreli_metin.append(atanacak)
         else:  #SEMBOL VE SAYILARIN DEĞİŞTİRİLMEDEN LİSTEYE KAYIT EDİLMESİ
-            atanacak=chr(harf)
+            atanacak = chr(harf)
             sifreli_metin.append(atanacak)
     for i in range(len(sifreli_metin)):
-                sifre+=sifreli_metin[i]
+                sifre += sifreli_metin[i]
     print("Orijinal Metin : " + sifre)
 
 def ascii_tablosu_yazdir(metin): #FONKSİYONA VERİLEN METNİN HER KARAKTERİN ÖNCE ASCII KONTROLÜ EĞER SORUN YOKSA ONLUK VE İKİLİK GÖSTERİMİ GÖSTEREN TABLO YAZDIRMA
     for karakter in metin:
-        if onluk>127:
+        onluk = ord(karakter)
+        if onluk > 127:
             print("ASCII dışı karakter tespit edildi. İşlem sonlandırılıyor...")
             break
     print("-------------------------------------")#ASCII TABLOYU YAZDIRMA BAŞLANGICI
     print("| KARAKTER | ONLUK | İKİLİK(BİNARY) |")
     print("-------------------------------------")
     for karakter in metin:
-        onluk= ord(karakter)
+        onluk = ord(karakter)
         print(f"|{karakter:10}|{onluk:^7}|{format(onluk,'08b'):^16}|")
 
     
