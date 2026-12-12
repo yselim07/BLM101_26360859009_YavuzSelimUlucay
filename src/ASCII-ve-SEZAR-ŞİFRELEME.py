@@ -63,7 +63,7 @@ def ascii_tablosu_yazdir(metin): #FONKSİYONA VERİLEN METNİN HER KARAKTERİN �
         onluk = ord(karakter)
         if onluk > 127:
             print("ASCII dışı karakter tespit edildi. İşlem sonlandırılıyor...")
-            break
+            return
     print("-------------------------------------")#ASCII TABLOYU YAZDIRMA BAŞLANGICI
     print("| KARAKTER | ONLUK | İKİLİK(BİNARY) |")
     print("-------------------------------------")
