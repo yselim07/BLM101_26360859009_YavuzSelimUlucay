@@ -9,7 +9,7 @@
 **5.Proje - Karakter Temsili ve Metin Gizleme(ASCII & Sezar)**
 
 
-Bu projede kullanıcıdan alınan ASCII tablosundaki karakterler ile yazılmış bir metinin her karakterini: karakter, onluk(decimal), ikilik(binary) gösterimi olan bir ASCII tablosu halinde oluşturur. Ayrıca modüler aritmetik kullanarak kullanıcıdan aldığımız metini ve kaydırma anahtarını Sezar algoritmasına göre şifreleme ve çözme işlemleri yapılır.
+Bu projede kullanıcıdan alınan ASCII tablosundaki karakterler ile yazılmış bir metnin her karakterini: karakter, onluk(decimal), ikilik(binary) gösterimi olan bir ASCII tablosu halinde oluşturur. Ayrıca modüler aritmetik kullanarak kullanıcıdan aldığımız metni ve kaydırma anahtarını Sezar algoritmasına göre şifreleme ve çözme işlemleri yapılır.
 
 ## Kurulum ve Çalıştırma
 - Gereksinim: Python 3.8 veya üzeri (herhangi bir ek kütüphaneye ihtiyaç yoktur)
