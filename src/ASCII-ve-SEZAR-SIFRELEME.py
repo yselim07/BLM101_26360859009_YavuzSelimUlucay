@@ -4,29 +4,19 @@ def sezar_sifreleme(metin,kaydirma_anahtar): #GİRİLEN METNİ VE GİRİLEN KARA
     for karakter in metin:
         harf=ord(karakter)
         if (harf>64 and harf<91 ):#BÜYÜK HARFLERİN ŞİFRELEME
-            if((harf+kaydirma_anahtar)>90):#HARF TAŞMA KONTROLÜ
-                sifreli_harf = (harf - 65 + kaydirma_anahtar) % 26 + 65
-                atanacak = chr(sifreli_harf)
-                sifreli_metin.append(atanacak)
-            else:#TAŞMAYAN HARFLERİN ŞİFRELENMESİ
-                sifreli_harf = harf+kaydirma_anahtar
-                atanacak = chr(sifreli_harf)
-                sifreli_metin.append(atanacak)
-        elif(harf>96 and harf<123):#KÜÇÜK HARFLERİN ŞİFRELEME
-            if((harf+kaydirma_anahtar)>122):#HARF TAŞMA KONTROLÜ
-                sifreli_harf = (harf - 97 + kaydirma_anahtar) % 26 + 97
-                atanacak = chr(sifreli_harf)
-                sifreli_metin.append(atanacak)
-            else:#TAŞMAYAN HARFLERİN ŞİFRELENMESİ
-                sifreli_harf = harf+kaydirma_anahtar
-                atanacak = chr(sifreli_harf)
-                sifreli_metin.append(atanacak)
+            sifreli_harf = (harf - 65 + kaydirma_anahtar) % 26 + 65
+            atanacak = chr(sifreli_harf)
+            sifreli_metin.append(atanacak)
+        elif(harf>96 and harf<123):#KÜÇÜK HARFLERİN ŞİFRELEME            
+            sifreli_harf = (harf - 97 + kaydirma_anahtar) % 26 + 97
+            atanacak = chr(sifreli_harf)
+            sifreli_metin.append(atanacak)
         else:  #SEMBOL VE SAYILARIN DEĞİŞTİRİLMEDEN LİSTEYE KAYIT EDİLMESİ
             atanacak = chr(harf)
             sifreli_metin.append(atanacak)
     for i in range(len(sifreli_metin)):
         sifre += sifreli_metin[i]
-    print("Sifreli Metin : " + sifre)
+    print("Şifreli Metin : " + sifre)
 
 def sezar_cozme(metin,kaydirma_anahtar): #GİRİLEN METNİ VE GİRİLEN KARAKTER KAYDIRMA DEĞERİ İLE ÇÖZME
     sifreli_metin = []
@@ -34,23 +24,13 @@ def sezar_cozme(metin,kaydirma_anahtar): #GİRİLEN METNİ VE GİRİLEN KARAKTER
     for karakter in metin:
         harf=ord(karakter)
         if (harf>64 and harf<91 ):#BÜYÜK HARF ÇÖZÜMLEME
-            if((harf-kaydirma_anahtar)<65):#HARF TAŞMA KONTROLÜ
-                sifreli_harf = (harf - 65 - kaydirma_anahtar) % 26 + 65
-                atanacak = chr(sifreli_harf)
-                sifreli_metin.append(atanacak)
-            else:
-                sifreli_harf = harf-kaydirma_anahtar
-                atanacak = chr(sifreli_harf)
-                sifreli_metin.append(atanacak)
+            sifreli_harf = (harf - 65 - kaydirma_anahtar) % 26 + 65
+            atanacak = chr(sifreli_harf)
+            sifreli_metin.append(atanacak)
         elif(harf>96 and harf<123):#KÜÇÜK HARF ÇÖZÜMLEME
-            if((harf-kaydirma_anahtar)<97):#HARF TAŞMA KONTROLÜ
-                sifreli_harf = (harf - 97 - kaydirma_anahtar) % 26 + 97
-                atanacak = chr(sifreli_harf)
-                sifreli_metin.append(atanacak)
-            else:#TAŞMYAN HARFLERİN ÇÖZÜMLENMESİ
-                sifreli_harf = harf-kaydirma_anahtar
-                atanacak = chr(sifreli_harf)
-                sifreli_metin.append(atanacak)
+            sifreli_harf = (harf - 97 - kaydirma_anahtar) % 26 + 97
+            atanacak = chr(sifreli_harf)
+            sifreli_metin.append(atanacak)
         else:  #SEMBOL VE SAYILARIN DEĞİŞTİRİLMEDEN LİSTEYE KAYIT EDİLMESİ
             atanacak = chr(harf)
             sifreli_metin.append(atanacak)
@@ -62,7 +42,7 @@ def ascii_tablosu_yazdir(metin): #FONKSİYONA VERİLEN METNİN HER KARAKTERİN �
     for karakter in metin:
         onluk = ord(karakter)
         if onluk > 127:
-            print("ASCII dışı karakter tespit edildi. İşlem sonlandırılıyor...")
+            print("ASCII dışı karakter tespit edildi. Menüye dönülüyor...")
             return#FONKSİYONU SONLANDIRIR.
     print("-------------------------------------")#ASCII TABLOYU YAZDIRMA BAŞLANGICI
     print("| KARAKTER | ONLUK | İKİLİK(BİNARY) |")
@@ -80,11 +60,11 @@ def menu():#BU FONKSİYON BİZE MENÜLERİ GÖSTERİP GEREKLİ FONKSİYONLARI Ç
         print("1- Metnin ASCII Değerlerini Göster")
         print("2- Metni Şifrele(Sezar)")
         print("3- Şifreli Metni Çöz(Sezar)")
-        print("0-Cikis")
+        print("0-Çıkış")
         try:
             secenek=int(input("Yapmak istediğiniz seçeneği giriniz (0-3): "))
         except ValueError:
-            print("Yanlış Tuşladınız Lutfen Tekrar Deneyiniz...")
+            print("Yanlış Tuşladınız Lütfen Tekrar Deneyiniz...")
             continue
         if secenek==1: #ASCII TABLO OLUŞTURMA
             yazi= input("Bir metin giriniz: ")
@@ -94,6 +74,9 @@ def menu():#BU FONKSİYON BİZE MENÜLERİ GÖSTERİP GEREKLİ FONKSİYONLARI Ç
             ascii_tablosu_yazdir(metin=yazi)
         elif secenek==2: #METİN ŞİFRELEME (SEZAR)
             yazi = input("Bir metin giriniz: ")
+            while(not yazi):
+                print("Metin girmediniz. Tekrar deneyiniz...\n")
+                yazi= input("Bir metin giriniz: ")
             try:
                 kaydirma= int(input("Kaydırma miktarı: "))
             except ValueError:
@@ -103,6 +86,9 @@ def menu():#BU FONKSİYON BİZE MENÜLERİ GÖSTERİP GEREKLİ FONKSİYONLARI Ç
             sezar_sifreleme(metin=yazi,kaydirma_anahtar=kaydirma)
         elif secenek==3: #METİN ÇÖZME (SEZAR)
             yazi = input("Bir metin giriniz: ")
+            while(not yazi):
+                print("Metin girmediniz. Tekrar deneyiniz...\n")
+                yazi= input("Bir metin giriniz: ")
             try:
                 kaydirma= int(input("Kaydırma miktari: "))
             except ValueError:
@@ -115,6 +101,5 @@ def menu():#BU FONKSİYON BİZE MENÜLERİ GÖSTERİP GEREKLİ FONKSİYONLARI Ç
             break
         else:
             print("Yanlış Tuşladınız Lütfen Tekrar Deneyiniz...")
-
 
 menu()
